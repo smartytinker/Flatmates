@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "Flatmates",
+    "slug": "flatmates",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.smartytinker.flatmates"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.smartytinker.flatmates"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Flatmates needs access to your photos so you can add pictures of your room."
+        }
+      ],
+      "expo-font"
+    ],
+    "scheme": "flatmates",
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
